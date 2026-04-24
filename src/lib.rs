@@ -5,3 +5,6 @@ pub mod rpc;
 pub mod state_machine;
 pub mod storage;
 pub mod types;
+
+#[cfg(test)]
+mod tests;
